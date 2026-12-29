@@ -6,9 +6,9 @@ Agent skills for making product and engineering decisions. Each skill is a folde
 
 | Skill | What it does | Use it when |
 | --- | --- | --- |
-| [`design-principles`](design-principles/SKILL.md) | Sets five "X over Y" principles and a tie-breaking protocol | Choosing between architectures, resolving trade-offs, scoping features |
-| [`project-goals`](project-goals/SKILL.md) | Defines success metrics and guardrails for the whole project and each subsystem | Scoping or prioritizing work, designing evals, checking impact |
-| [`empirical-research`](empirical-research/SKILL.md) | Checks a new idea against the principles, goals and existing skills, with evidence | Deciding whether to build something, before writing production code |
+| [`design-principles`](elementals/design-principles/SKILL.md) | Sets five "X over Y" principles and a tie-breaking protocol | Choosing between architectures, resolving trade-offs, scoping features |
+| [`project-goals`](elementals/project-goals/SKILL.md) | Defines success metrics and guardrails for the whole project and each subsystem | Scoping or prioritizing work, designing evals, checking impact |
+| [`empirical-research`](elementals/empirical-research/SKILL.md) | Checks a new idea against the principles, goals and existing skills, with evidence | Deciding whether to build something, before writing production code |
 
 ## How they fit together
 
@@ -24,7 +24,7 @@ For Claude Code, run this from the root of this repo to make the skills availabl
 
 ```bash
 mkdir -p ~/.claude/skills
-cp -R design-principles project-goals empirical-research ~/.claude/skills/
+cp -R elementals/design-principles elementals/project-goals elementals/empirical-research ~/.claude/skills/
 ```
 
 To use them in one project only, copy the folders into that project's `.claude/skills/` instead.
