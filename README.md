@@ -13,6 +13,7 @@ The skills are in two folders: `elementals/` for any project, and `gyre/` for th
 | [`design-principles`](elementals/design-principles/SKILL.md) | Sets five "X over Y" principles and a tie-breaking protocol | Choosing between architectures, resolving trade-offs, scoping features |
 | [`project-goals`](elementals/project-goals/SKILL.md) | Defines success metrics and guardrails for the whole project and each subsystem | Scoping or prioritizing work, designing evals, checking impact |
 | [`empirical-research`](elementals/empirical-research/SKILL.md) | Checks a new idea against the principles, goals and existing skills, with evidence | Deciding whether to build something, before writing production code |
+| [`product-decision-checks`](elementals/product-decision-checks/SKILL.md) | Runs eight checks that turn a proposed solution into a tested hypothesis and a next action | Handling unclear product requests, weak evidence, roadmap trade-offs or PRDs, outside Gyre |
 
 ### Gyre
 
@@ -29,7 +30,7 @@ These skills are for the Gyre project only. In Gyre, use `gyre-foundation` inste
 
 ## How they fit together
 
-**Elementals:** `empirical-research` reads the other two skills, so install all three together:
+**Elementals:** `empirical-research` reads `design-principles` and `project-goals`, so install all three together (`product-decision-checks` works on its own):
 
 1. `design-principles` says how to choose.
 2. `project-goals` says what success looks like.
