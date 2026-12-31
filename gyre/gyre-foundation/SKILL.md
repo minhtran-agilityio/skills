@@ -1,6 +1,6 @@
 ---
 name: "gyre-foundation"
-description: "Shared base for all Gyre work: principles, goals, fixed limits and which rule wins. Read it first when any other gyre skill runs, or when Gyre work needs a choice between options, a scope or priority call, or a measure of success. Minh Tran may say nên chọn cái nào, ưu tiên gì, có đúng hướng không, thế nào là xong. In Gyre, use it instead of design-principles and project-goals. Not for other projects."
+description: "Shared base for all Gyre work: principles, goals, fixed limits, where the truth lives and which rule wins. Read it first when any other gyre skill runs, or when Gyre work needs a choice between options, a scope or priority call, or a measure of success. Minh Tran may say which one should I pick, what comes first, are we on track, what counts as done. Minh Tran often writes in Vietnamese: match these by meaning. In Gyre, use it instead of design-principles and project-goals, unless Minh Tran names one of them. Not for other projects."
 ---
 
 # Gyre foundation
@@ -18,7 +18,7 @@ Both sides are good. When you can have only one, choose the left.
 | Choose | Over | Use it when | Source |
 |---|---|---|---|
 | A result you can trust without redoing it | A fast result | Deciding whether to add a check, a preview or proof | Guiding principle |
-| People in any team can do it alone | More options for experts | A setting, term or step only a developer would understand | Goal 27/12; the right side is Claude's reading |
+| People in any team can do it alone | More options for experts | A setting, term or step only a developer would understand | Goal 27/12, approved 29/12 |
 | Usable and free of bugs | A prettier interface | Ordering fixes against visual polish | Trung, 4/12 |
 | Say it before doing it | Silent automation | AI or the system changes something for the user | Grill loop self-check |
 | A pattern Lumen already has | A new pattern | Drawing any screen or component | Rule 24/12 |
@@ -52,6 +52,15 @@ There are no target numbers yet. Do not invent any, and do not borrow the number
 - Order of work (27/12): prototype and design, then the spec, then code. Say "prototype" or "app code" so it is clear which one is meant.
 - The prototype shows how it works. The spec explains why, plus the logic you cannot see on screen.
 
+## Where the truth lives now
+
+- **How it works:** the prototype in use. Memory `gyre-lumen-v13-sync` gives the link, version and branch.
+- **Rules and why:** `doc/console/specs/spec.md` on that same branch. On what Gyre does, it wins over `docs/build/SPEC.md`, which holds the technical side.
+- **App code:** GitHub, `hugepigstudio/gyre`. Memory `gyre-repo-access` says how to read it.
+- **Background only:** MVP Spec, App Spec, Product Brainstorm and the old UI/UX page. Check anything from them against `spec.md` before quoting it as a rule.
+
+If the prototype and `spec.md` disagree, name both. Do not pick one quietly.
+
 ## Who decides
 
 This order wins when rules disagree:
@@ -68,8 +77,11 @@ If you follow a higher rule against a lower one, name the lower rule in one line
 - **Try on a copy, show before and after, wait for "ok":** changing a rule, a permission, a role, or how the live prototype behaves.
 - **Ask first:** anything other people will see, anything that deletes, and anything hard to undo.
 
+When you ask Minh Tran to choose, send in the same message: your pick, one reason, its weak point, and one real case you tried it on. If you did not try it, say so.
+
 ## Using the general skills in Gyre
 
+- When Minh Tran names a general skill, run it, also when that skill says it is not for Gyre. Goals, limits and "Who decides" still come from this file.
 - `empirical-research`: use it only to check whether something is technically possible. BUILD means "build it on the prototype", not "write production code". Whether users need it is a different question: use mode H of `gyre-prototype-grill-loop`.
 - "At most 3 interactions" in `project-goals` does not apply. A confirmation before something that costs AI usage or is hard to undo does not count as friction.
 
@@ -83,6 +95,6 @@ If you follow a higher rule against a lower one, name the lower rule in one line
 
 - Reply in Vietnamese, plain and short, answer first. Keep English for UI labels, IDs and field names.
 - A report, proposal or longer review is an HTML artifact, never a Claude Doc: VI/EN switch, studio style (CSS from gyre/mvp-web-features/mvp-web-features.html), labelled ephemeral or living. Not in Gyre Hub unless asked.
-- Tag proposals "not approved" (in Vietnamese text: "chưa duyệt") until Minh Tran decides.
+- Tag proposals "not approved" until Minh Tran decides, in the language of the text.
 - Save the link, decisions and open questions to project memory.
 - Post nothing to Slack, Toki or Tazko without Minh Tran's go-ahead.

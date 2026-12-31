@@ -1,6 +1,6 @@
 ---
 name: "gyre-prototype-grill-loop"
-description: "Use in Gyre when Minh Tran wants to try, grill, critique, persona- or role-test, UX-audit or reconcile rules on the Lumen prototype, to ask why a feature is needed or why this way and not another, or how users will learn it. Says grill me, thử flow, test như user, phản biện, tại sao cần, dạy user, rà mâu thuẫn, check review. Not for RFCs."
+description: "Use in Gyre when Minh Tran wants to design or rework one screen, or to try, grill, critique, persona- or role-test, UX-audit or reconcile rules on the Lumen prototype, to ask why a feature is needed or why this way and not another, or how users will learn it. Says design this screen, draw options, this is not clear, grill me, try the flow, test like a user, find the faults, why do we need this, teach the user, find conflicts, check review. Minh Tran often writes in Vietnamese: match these by meaning. Not for RFCs."
 ---
 
 # Gyre prototype and grill loop
@@ -11,26 +11,27 @@ The work loop for one interactive flow: agree on the goal, build on the base, tr
 
 **The base** is the prototype in use for work now. Read the memory note `gyre-lumen-v13-sync`, and any newer note it points to, for the link and version. Since 29/12 it is "Gyre Lumen v1.3". Do not edit or compare with Backup or An's page unless Minh Tran asks.
 
-Use `gyre-product-concept` when there is no screen yet and the question is which product to make. Use `gyre-screen-design-loop` to draw static frames for a new screen. Use `gyre-proposal-review` to critique an RFC or proposal. To try logic that is already in the base, stay in this skill.
+Use `gyre-product-concept` when there is no screen yet and the question is which product to make. Use `gyre-proposal-review` to critique an RFC or proposal. To try logic that is already in the base, stay in this skill.
 
 ## Pick the mode from what Minh Tran says
 
-Minh Tran writes short messages and does not call commands. Pick the mode yourself, say in one line which mode you are in, then do it. The phrases below are Minh Tran's own words, so they stay in Vietnamese.
+Minh Tran writes short messages and does not call commands. Pick the mode yourself, say in one line which mode you are in, then do it. Minh Tran often writes in Vietnamese, so match the phrases below by meaning, not word for word.
 
 | Minh Tran says | Mode |
 |---|---|
-| "grill me", "grill tôi N vòng", "làm rõ điểm còn vướng" | A. Question Minh Tran |
-| "phản biện", "grill thiết kế này", "bắt lỗi" | B. Critique the design |
-| "test như user", "persona", "run full flow", "use case", "theo từng role" | C. Play the user, or test by role |
-| "audit", "chấm điểm" | D. UX audit |
+| "grill me", "grill me for N rounds", "clear up what is still open" | A. Question Minh Tran |
+| "challenge this", "grill this design", "find the faults" | B. Critique the design |
+| "test like a user", "persona", "run full flow", "use case", "role by role" | C. Play the user, or test by role |
+| "audit", "score it" | D. UX audit |
 | "check new review", "check codex" | E. Read a review round |
-| "make sample", "để tôi try out", "mock" | F. Build on the base |
-| "reconcile", "rà mâu thuẫn", "có conflict không", "check với spec" | G. Reconcile the rules |
-| "user cần gì", "tại sao cần", "có hợp lý không", "sao không làm cách kia" | H. Why it exists, why this way |
-| "dạy user", "onboarding", "user mới có hiểu không", "hướng dẫn dùng" | I. How users learn it |
-| "ok", "sửa đi", "fix 2.3.4" | Fix exactly the items just proposed, on the base |
+| "make sample", "let me try it out", "mock" | F. Build on the base |
+| "design this screen", "draw the screen", "redo the screen", "draw options", "not clear yet" | J. Design one screen |
+| "reconcile", "find contradictions", "any conflict?", "check against the spec" | G. Reconcile the rules |
+| "what does the user need", "why do we need this", "does it make sense", "why not the other way" | H. Why it exists, why this way |
+| "teach the user", "onboarding", "will a new user understand", "how to use it" | I. How users learn it |
+| "ok", "go fix it", "fix 2.3.4" | Fix exactly the items just proposed, on the base |
 
-"Grill" has two meanings: question Minh Tran (A) or critique the design (B). If "me" or "tôi" is the one being questioned, pick A. If the message says "thiết kế này" (this design) or "luồng này" (this flow), pick B.
+"Grill" has two meanings: question Minh Tran (A) or critique the design (B). If Minh Tran is the one being questioned ("me"), pick A. If the message says "this design" or "this flow", pick B.
 
 ## Before building: settle 4 lines
 
@@ -41,6 +42,12 @@ Write these 4 lines in the thread. Fill them in yourself from memory, Notion and
 3. **Riskiest assumption**, and the sign that it is wrong.
 4. **Stopping point:** what must be true for this flow to be locked, and which goal in `gyre-foundation` it serves.
 
+Then settle 3 things about where you build, and write them in one line each:
+
+- **Base:** the branch and commit you start from. Fetch it now; do not trust a copy from this morning. If the working branch is behind `feat/batch-01`, bring that in before you build, not before the push.
+- **Same thing elsewhere:** every place that shows or uses the same behaviour: Steps and Diagram, view and edit, the other packages and projects, each role, narrow width. Change them all in this round, or name the ones you leave out and why.
+- **Real case:** the most complex real flow you can reach, next to the clean sample. Options and pictures use it.
+
 Check the real code before adding or removing a concept (archive, delete, round, permission). If you cannot reach the code, say clearly that it is a guess.
 
 When the work changes a rule (permission by role, state, limit, name or version number), run the short version of G before editing. When the work adds or removes a step, button or panel, run the short version of H.
@@ -49,7 +56,7 @@ When the work changes a rule (permission by role, state, limit, name or version 
 
 - Default: 3 rounds, at most 3 questions each. If Minh Tran gives another number, use that.
 - Each question has: the problem and the screen it is on, options A/B/C, one recommendation with the reason, and the weak point of the recommendation.
-- Accept answers like "1A 2A 3B" or "ok cả 3". Do not use three cards for three small questions. A card is only for one decision that is big or hard to reverse.
+- Accept answers like "1A 2A 3B" or "ok to all 3". Do not use three cards for three small questions. A card is only for one decision that is big or hard to reverse.
 - Order: round 1 is the end result and what the screen promises; round 2 is limits, errors and drafts; round 3 is what happens after finishing, and the build order.
 - Do not ask what an earlier decision or the code already answers. If an answer goes against an earlier decision, name the decision it replaces.
 - After the last round, run the short version of G on the answers. Then edit the base once, and return a table of "what was chosen, where to see it".
@@ -92,11 +99,12 @@ Read the feature's review page (memory `gyre-notion-review-pages`). Re-run each 
 ## F. Build on the base
 
 - Re-read the live version right before saving, because several threads edit it. Change only the part this thread owns.
-- Check the Gyre design system on Lumen before drawing (memory `gyre-lumen-design-system`). If a pattern exists, follow it. If Minh Tran's idea goes against an Accepted rule, name the rule and propose a change request.
+- Check the Gyre design system on Lumen before drawing (memory `gyre-lumen-design-system`), then Gyre UI Components (memory `gyre-ui-components`) and reuse its exact markup. If a pattern exists, follow it. If Minh Tran's idea goes against an Accepted rule, name the rule and propose a change request.
 - A comment with a screenshot: fix only the place in the picture. Do not apply it elsewhere on your own.
 - Build the main flow first, then the error samples that could change the design. Always include one clean sample that asks nothing extra.
 - The report must list what is simulated: what is sample data, what follows real logic, and what the real app does not have yet. If a question or error repeats across samples, say why.
 - Work judged by eye (button position, colour, layout): send a screenshot first, with 2-3 options if it is unclear, and apply only after a choice is made.
+- Options are ready to choose from only when each one is drawn on the real case, you have clicked through it, and you say which one you pick, why, and its weak point. Compare them with the principles in `gyre-foundation` and with question 8 of the self-check. Minh Tran should not have to ask "which one do you prefer", "did you try it" or call a principles skill for this.
 - Changing a rule or permission: try it on a copy, send before and after screenshots, and update the live version only after an "ok".
 
 ## G. Reconcile the rules
@@ -163,9 +171,40 @@ Purpose: the user can do the job the first time with nobody sitting next to them
 5. Guidance must be easy to close, easy to open again, and must not slow down experienced users.
 6. **Check:** give the task to someone who has not seen the screen, with no explanation. It passes when they answer the 3 questions of "First-time user" in C correctly. Claude playing a role is only a pre-test.
 
+## J. Design one screen
+
+For a screen that is new, or that needs a new layout. One screen, one thread. Draw it in the base, following F.
+
+1. **Input by role.** Sort the comments from Trung, the team and earlier decisions by the roles in C, plus a person working alone and a big team. Write the main job of each role on this screen, then 3 to 5 gaps between the prototype, the decisions and those jobs.
+2. **Draw, do not explain.** When something is unclear, draw options A/B/C on the real case, each showing what every role sees. Test a small rule (count, badge, order) on about 9 cases, such as 0 items, 99+, mixed roles.
+3. **Simplify.** One summary sentence, one list of what to look at, the rest closed. Never two routes to the same content.
+4. **Check the screen:**
+   - **Next step:** the next decision is clear without scrolling or opening anything.
+   - **Where am I:** each row says what it is, where it lives and why it is yours. Drop any level the page already shows.
+   - **Counts:** a number means "waiting for you" and appears in one place.
+   - **Empty:** one line and one action, never a blank screen.
+   - **Coming back:** the user returns to the exact place, with the draft kept.
+   - **Status:** feedback appears where the user acted. Draft saved, sent and AI finished look different. Sending and error states are drawn; on error the input stays and the cause is named.
+   - **Lists:** List view and Grid view show the same fields in the same order.
+   - **Object pages:** the header has pin and a ⋮ menu, split by role.
+   - **Same component, same look:** measure size, position and wording against the other screens, in light and dark.
+5. **Lock** as in "Stopping point". Then leave the screen alone until Minh Tran reopens it.
+
+## Check it before Minh Tran sees it
+
+Saying "tested" is not enough: the bugs Minh Tran found on 30/12 were in work reported as tested. They sat in a state nobody opened, or in the control next to the new one.
+
+1. **Run the check tool** on the exact file you will show, against the version before your change: `/mnt/project-files/gyre/skills/prototype-check/` (read its README). Write one walk for each thing you changed. If the tool is not there, do the same by hand.
+2. **Click every control you added, and every control in the same panel or bar.** After each click, name what changed on the screen. "Nothing I can see" is a bug, even when the code ran.
+3. **Open the states that break:** left sidebar open and closed, right panel open, a 60-character name, empty, read-only role, 1440 and 1000 px, and the real case. For a field that opens by itself, type at once without clicking into it.
+4. **Do it in every place on the "Same thing elsewhere" line.** Then Undo, and check that the flow is back as it was.
+5. **Look at each picture** before you send it: text cut or covered, rows out of line, something on top of something else.
+
+A bug you see yourself gets fixed before you report, not listed as "not fixed yet", unless the fix changes a rule.
+
 ## Self-check before reporting done
 
-Start from the normal entry point, not straight on the screen you just edited. Answer 7 questions:
+Start from the normal entry point, not straight on the screen you just edited. Answer 8 questions:
 
 1. Does the end result appear where the user will look for it, even while it is still a draft?
 2. While something is running, does the user know what the system is doing?
@@ -174,12 +213,28 @@ Start from the normal entry point, not straight on the screen you just edited. A
 5. Can a wrong choice be fixed without starting over?
 6. Does a screen meant for reading pull the user into an editing screen?
 7. When done, does a new user know what they now have and where the next step is?
+8. Without guessing, can the user say what this is, and how to open it, change it and remove it?
 
-Fix anything that fails before reporting. Say clearly where you clicked: a local copy or the live version.
+Fix anything that fails before reporting. Say clearly where you clicked (a local copy or the live version), which states you opened, and which you did not.
+
+## Show each suggestion as before and after
+
+In every mode, a suggested change comes with two pictures, so a reviewer understands it without opening the prototype.
+
+1. **Before:** a screenshot of the version in use, in the state where the problem shows. **After:** the suggestion really built on a copy, then a screenshot of it. Do not touch the live version until Minh Tran says "ok".
+2. Both pictures use the same screen, data, role, theme, size and crop, so only the change differs. Zoom in until the text is easy to read.
+3. Mark the place on both with the number of the finding. Put the pair side by side, Before on the left, with one line under it: what is wrong, what changes, why.
+4. Changes on the same screen that do not affect each other can share one pair. Start with the most serious.
+5. A change with several steps gets one pair per step. A change you cannot see on a screen (permission, rule, limit) gets a small before/after table.
+6. If you could not build the "after", say so and why. Never present a drawing or a guess as a screenshot.
+
+Up to 3 pairs go in the chat. More than 3 go on one page (artifact), in the order of the findings, with the link and the top 3 in the chat. When there is a review round in Notion, put the pairs there too.
 
 ## Report the result
 
-Order: conclusion, how to try it (where to open, which sample to click), what changed, what is missing, one question to decide. For a bug, write: the task, how to reproduce it, what was seen, what is needed. Number the items so Minh Tran can answer "fix 2.3.4".
+Order: conclusion, how to try it (where to open, which sample to click), what changed, what is missing, one question to decide. For a bug, write: the task, how to reproduce it, what was seen, what is needed. Number the items so Minh Tran can answer "fix 2.3.4", and give each suggested change its before and after pictures.
+
+When the work goes to GitHub, follow `gyre-ship-change`.
 
 Write one round on the Notion page and save decisions to memory. When a new decision replaces an old one, record what was replaced and where the old rule is still written.
 
@@ -187,7 +242,7 @@ Write one round on the Notion page and save decisions to memory. When a new deci
 
 After each round, compare with the "Stopping point" set at the start and say one of three things:
 
-- **Reached:** run the full version of G, then propose locking it ("chốt"). When Minh Tran agrees, update Notion and memory and write the hand-off.
+- **Reached:** run the full version of G, then propose locking it. When Minh Tran agrees, update Notion and memory and write the hand-off.
 - **Not reached:** name exactly what still blocks it.
 - **Needs real people:** give a 10-minute script with one question about the last time they met this situation, one task, 3 things to watch and the sign of failure. Do not ask "do you like it" or "would you use it".
 

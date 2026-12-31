@@ -1,6 +1,6 @@
 ---
 name: "gyre-product-concept"
-description: "In the Gyre project, turn a need or idea into a product concept - who it is for, jobs to be done, options compared, before/after story, smallest MVP slice and a test - or prepare an investor pitch. Use when Minh Tran says ý tưởng, idea, nên làm gì, concept, MVP scope, brief, pitch cho Trung, làm sao để user quay lại. Not for one screen's UI (use gyre-screen-design-loop) or RFC review."
+description: "In the Gyre project, turn a need or idea into a product concept - who it is for, jobs to be done, options compared, before/after story, smallest MVP slice and a test - or prepare an investor pitch. Use when Minh Tran says idea, what should we build, concept, MVP scope, brief, pitch for Trung, how do we make users come back. Minh Tran often writes in Vietnamese: match these by meaning. Not for one screen's UI (use gyre-prototype-grill-loop) or RFC review."
 ---
 
 # Gyre product concept
@@ -12,8 +12,8 @@ Goal: decide what to build, for whom, and how to test it cheaply.
 ## 1. From need to options
 - Start from a real situation (from the team, Trung, bug reports, the app) or label it as assumed. Mark the need with its evidence level (M1 to M4, see `gyre-foundation`). Name the actor, when it happens, what they try to do, how they cope today, and the loss.
 - Split user, buyer and operator when they differ (designer, admin, member, investor, Genii as runner).
-- Turn high-level asks into results you can observe. Keep locked decisions (Minh Tran said "chốt") and the fixed limits in `gyre-foundation`. Say which goal there the idea serves.
-- Check what Gyre and nearby products (Genii, Tazko, Nest, Toki, Gitto) already do before adding a feature. Check Gyre Ideas for an existing I-NN.
+- Turn high-level asks into results you can observe. Keep decisions Minh Tran has locked and the fixed limits in `gyre-foundation`. Say which goal there the idea serves.
+- Check what Gyre (see "Where the truth lives now" in `gyre-foundation`) and nearby products (Genii, Tazko, Nest, Toki, Gitto) already do before adding a feature. Check Gyre Ideas for an existing I-NN.
 - Place the idea on an opportunity tree first: the outcome wanted, the problems under it in the user's own words ("I struggle to ..."), and at least 3 different solutions for the chosen problem. Say which branch the idea sits on. Users name problems, not solutions.
 - Compare different mechanisms on the same situation. Always include "improve the process" and "reuse an existing feature". Score by value, frequency, trust, effort, risk and reuse. Give exactly the number of ideas asked for. Always include one simpler version that rests on fewer assumptions. Beside every option show the rough size of the work and what it obliges the team to keep doing.
 

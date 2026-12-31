@@ -21,12 +21,13 @@ These skills are for the Gyre project only. In Gyre, use `gyre-foundation` inste
 
 | Skill | What it does | Use it when |
 | --- | --- | --- |
-| [`gyre-foundation`](gyre/gyre-foundation/SKILL.md) | Holds the shared principles, goals, fixed limits and which rule wins | Running any other Gyre skill, choosing between options, setting scope or priority |
-| [`gyre-prototype-grill-loop`](gyre/gyre-prototype-grill-loop/SKILL.md) | Tries, critiques and tests a flow in the prototype, by role and by persona | Checking a flow, asking why a feature is needed, or how users will learn it |
-| [`gyre-screen-design-loop`](gyre/gyre-screen-design-loop/SKILL.md) | Takes one screen from input by role to a locked design | Designing or reworking one screen |
+| [`gyre-foundation`](gyre/gyre-foundation/SKILL.md) | Holds the shared principles, goals, fixed limits, where the truth lives and which rule wins | Running any other Gyre skill, choosing between options, setting scope or priority |
+| [`gyre-prototype-grill-loop`](gyre/gyre-prototype-grill-loop/SKILL.md) | Designs one screen, and tries, critiques and tests a flow in the prototype, with before and after pictures for each suggested change | Designing or reworking a screen, checking a flow, asking why a feature is needed, or how users will learn it |
 | [`gyre-proposal-review`](gyre/gyre-proposal-review/SKILL.md) | Reviews a proposal and gives a verdict: Go, Go with conditions or No-Go | Reviewing a proposal, RFC, architecture or design doc |
 | [`gyre-product-concept`](gyre/gyre-product-concept/SKILL.md) | Turns a need into a concept, a smallest slice and a test | Shaping an idea, scoping an MVP, preparing a pitch |
 | [`gyre-product-research`](gyre/gyre-product-research/SKILL.md) | Researches a product question and gives a recommendation with sources | Comparing competitors, UX patterns or best practices |
+| [`gyre-spec-writer`](gyre/gyre-spec-writer/SKILL.md) | Writes and checks the product spec against the team's spec notes | Writing, changing or reviewing the product spec |
+| [`gyre-ship-change`](gyre/gyre-ship-change/SKILL.md) | Takes prototype and spec work to GitHub and brings the newest version back | Committing, pushing, opening a PR, merging or syncing |
 
 ## How they fit together
 
@@ -36,7 +37,7 @@ These skills are for the Gyre project only. In Gyre, use `gyre-foundation` inste
 2. `project-goals` says what success looks like.
 3. `empirical-research` tests an idea against both and gives a verdict: `BUILD`, `ADAPT` or `DO NOT BUILD`.
 
-**Gyre:** the other five skills read `gyre-foundation` first, so always install it with them.
+**Gyre:** the other six skills read `gyre-foundation` first, so always install it with them.
 
 ## Install
 
